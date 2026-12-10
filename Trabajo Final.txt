@@ -1,0 +1,8 @@
+Trabajo Final
+Modelado Predictivo I-Regresión y Clasificación
+Proyecto Práctico
+Predicción de Abandono de Clientes
+Integrantes:
+Leandro Javier Stanley
+Jeremias Fonseca
+Sonia Jara
